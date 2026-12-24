@@ -1,0 +1,45 @@
+id: cv-cm-ai-image-generator
+name: cv.cm AI Image Generator
+category: image
+url: https://cv.cm/en/ai-image-generator/
+summary: Text-to-image generator that runs Janus-Pro-1B on your own graphics card in the browser, without an account or watermark.
+free_type: permanent
+limits: No daily limit; 384 px images, optional AI upscale to 768 or 1536 px
+access:
+  - web
+requires:
+  account: false
+  credit_card: null
+  phone: null
+  other: Browser with WebGPU; the first run downloads about 1.5 GB of model files
+models:
+  - Janus-Pro-1B
+commercial_use: true
+tos: ok
+data_use: Prompts and pictures stay in the browser tab and are not uploaded.
+tags:
+  - image
+  - browser
+  - webgpu
+affiliation: none
+notes: Submitted by the maker of cv.cm. Commercial use follows the DeepSeek Model License, which forbids some uses.
+watch:
+  url: https://cv.cm/en/ai-image-generator/
+  contains:
+    - no daily limit
+status: unverified
+last_verified: null
+added: '2026-12-24'
+evidence:
+  - url: https://cv.cm/en/ai-image-generator/
+    quote: 'Free, no account, no daily limit and no watermark: the work runs on your own device, so there is no server cost to charge for.'
+    checked: '2026-12-24'
+  - url: https://cv.cm/en/ai-image-generator/
+    quote: 'Janus-Pro-1B, an open model from DeepSeek, reads your text and draws a 384 × 384 picture token by token. Real-ESRGAN can then enlarge it to 768 or 1536 px.'
+    checked: '2026-12-24'
+  - url: https://cv.cm/en/ai-image-generator/
+    quote: The model downloads once (about 1.5 GB) and is kept in your browser.
+    checked: '2026-12-24'
+  - url: https://cv.cm/en/ai-image-generator/
+    quote: Yes. The DeepSeek Model License allows commercial use.
+    checked: '2026-12-24'
